@@ -1,132 +1,196 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>暖暖散步｜探索暖暖區</title>
+  <title>基隆哪裡趣・暖暖篇</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- 導覽列 -->
-  <header class="navbar">
-    <a href="#" class="logo">NUANNUAN.</a>
-
-    <nav>
-      <a href="#about">認識暖暖</a>
-      <a href="#scenery">自然風景</a>
-      <a href="#culture">在地特色</a>
-    </nav>
+  <!-- 最上方橫幅 -->
+  <header class="top-banner">
+    <p>基隆哪裡趣・暖暖篇</p>
   </header>
 
+  <!-- 右上角選單 -->
+  <details class="menu">
+    <summary>
+      <span>MENU</span>
+      <span class="menu-icon">☰</span>
+    </summary>
+
+    <div class="menu-content">
+      <a href="#home">首頁</a>
+      <a href="#about">認識暖暖</a>
+      <a href="#scenery">特色景點</a>
+      <a href="#culture">在地文化</a>
+      <a href="#transport">交通資訊</a>
+    </div>
+  </details>
+
+  <!-- 左側垂直導覽列 -->
+  <aside class="side-nav">
+    <a href="#home" class="active">首頁</a>
+    <a href="#about">認識暖暖</a>
+    <a href="#scenery">特色景點</a>
+    <a href="#culture">在地文化</a>
+    <a href="#transport">交通資訊</a>
+  </aside>
+
   <!-- 首頁主視覺 -->
-  <section class="hero">
-    <div class="hero-content">
-      <p class="small-title">DISCOVER NUANNUAN</p>
-      <h1>慢慢走，<br>遇見暖暖。</h1>
-      <p class="hero-text">
-        沿著山林與河流，感受暖暖獨有的自然風景。
-      </p>
-      <a href="#about" class="main-button">開始探索 →</a>
-    </div>
-  </section>
+  <main>
 
-  <!-- 認識暖暖 -->
-  <section class="about section" id="about">
-    <div class="section-heading">
-      <p class="english-title">ABOUT NUANNUAN</p>
-      <h2>認識暖暖</h2>
-      <p>一座融合山林、河流與人文風景的地方。</p>
-    </div>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="small-title">KEELUNG TRAVEL GUIDE</p>
 
-    <div class="about-content">
-      <img
-        src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
-        alt="山林與湖泊風景"
-      >
+        <h1>
+          基隆哪裡趣
+          <span>暖暖篇</span>
+        </h1>
 
-      <div class="about-text">
-        <h3>在自然之間，<br>發現生活的美好。</h3>
-        <p>
-          暖暖位於基隆市，擁有山林、河流與豐富的地方特色。
-          從自然景觀到人文故事，都能看見這個地方獨特的生活風貌。
+        <p class="hero-text">
+          沿著山林與河流，<br>
+          發現暖暖獨有的自然與人文風景。
         </p>
-        <p>
-          放慢腳步，沿著河岸散步，或走進山林，
-          用自己的步調認識暖暖。
-        </p>
+
+        <a href="#about" class="main-button">
+          開始探索 →
+        </a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 自然風景 -->
-  <section class="scenery section" id="scenery">
-    <div class="section-heading">
-      <p class="english-title">NATURE & SCENERY</p>
-      <h2>走進自然風景</h2>
-      <p>從山林、河流到特殊地形，感受自然的魅力。</p>
-    </div>
+    <!-- 認識暖暖 -->
+    <section class="about section" id="about">
 
-    <div class="card-container">
+      <div class="section-heading">
+        <p class="english-title">ABOUT NUANNUAN</p>
+        <h2>認識暖暖</h2>
+        <p>一座融合山林、河流與人文風景的地方。</p>
+      </div>
 
-      <article class="scenery-card">
+      <div class="about-content">
         <img
-          src="https://images.unsplash.com/photo-1448375240586-882707db888b"
-          alt="綠意盎然的森林"
+          src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+          alt="山林與湖泊風景"
         >
-        <div class="card-text">
-          <span>01 / FOREST</span>
-          <h3>山林綠意</h3>
-          <p>走進綠意環繞的山林，感受大自然的寧靜。</p>
+
+        <div class="about-text">
+          <h3>在自然之間，<br>發現生活的美好。</h3>
+
+          <p>
+            暖暖位於基隆市，擁有山林、河流與豐富的地方特色。
+            從自然景觀到人文故事，都能看見這個地方獨特的生活風貌。
+          </p>
+
+          <p>
+            放慢腳步，沿著河岸散步，或走進山林，
+            用自己的步調認識暖暖。
+          </p>
         </div>
-      </article>
+      </div>
+    </section>
 
-      <article class="scenery-card">
-        <img
-          src="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2"
-          alt="河流自然景色"
-        >
-        <div class="card-text">
-          <span>02 / RIVER</span>
-          <h3>河岸風光</h3>
-          <p>沿著河流欣賞景色，觀察水與土地交織的風貌。</p>
-        </div>
-      </article>
+    <!-- 特色景點 -->
+    <section class="scenery section" id="scenery">
 
-      <article class="scenery-card">
-        <img
-          src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
-          alt="自然山景"
-        >
-        <div class="card-text">
-          <span>03 / LANDSCAPE</span>
-          <h3>壺穴地形</h3>
-          <p>認識河流長時間作用形成的特殊地形景觀。</p>
-        </div>
-      </article>
+      <div class="section-heading">
+        <p class="english-title">NATURE & SCENERY</p>
+        <h2>走進自然風景</h2>
+        <p>從山林、河流到特殊地形，感受自然的魅力。</p>
+      </div>
 
-    </div>
-  </section>
+      <div class="card-container">
 
-  <!-- 在地特色 -->
-  <section class="culture section" id="culture">
-    <div class="culture-content">
-      <p class="english-title">LOCAL CULTURE</p>
-      <h2>不只有風景，<br>還有暖暖的故事。</h2>
-      <p>
-        從鐵道、地方歷史到自然生態，
-        每一個角落都藏著值得探索的故事。
-      </p>
-      <a href="#top" class="text-link">回到頁面頂端 ↑</a>
-    </div>
-  </section>
+        <article class="scenery-card">
+          <img
+            src="https://images.unsplash.com/photo-1448375240586-882707db888b"
+            alt="綠意盎然的森林"
+          >
+
+          <div class="card-text">
+            <span>01 / FOREST</span>
+            <h3>山林綠意</h3>
+            <p>走進綠意環繞的山林，感受大自然的寧靜。</p>
+          </div>
+        </article>
+
+        <article class="scenery-card">
+          <img
+            src="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2"
+            alt="河流自然景色"
+          >
+
+          <div class="card-text">
+            <span>02 / RIVER</span>
+            <h3>河岸風光</h3>
+            <p>沿著河流欣賞景色，觀察水與土地交織的風貌。</p>
+          </div>
+        </article>
+
+        <article class="scenery-card">
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+            alt="自然山景"
+          >
+
+          <div class="card-text">
+            <span>03 / LANDSCAPE</span>
+            <h3>壺穴地形</h3>
+            <p>認識河流長時間作用形成的特殊地形景觀。</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 在地文化 -->
+    <section class="culture section" id="culture">
+
+      <div class="culture-content">
+        <p class="english-title">LOCAL CULTURE</p>
+
+        <h2>不只有風景，<br>還有暖暖的故事。</h2>
+
+        <p>
+          從鐵道、地方歷史到自然生態，
+          每一個角落都藏著值得探索的故事。
+        </p>
+
+        <a href="#home" class="text-link">
+          回到首頁 ↑
+        </a>
+      </div>
+
+    </section>
+
+    <!-- 交通資訊 -->
+    <section class="transport section" id="transport">
+
+      <div class="section-heading">
+        <p class="english-title">TRANSPORTATION</p>
+        <h2>如何前往暖暖？</h2>
+        <p>規劃一趟暖暖小旅行，探索這座小鎮。</p>
+      </div>
+
+      <div class="transport-content">
+        <p>交通資訊與路線介紹，敬請期待。</p>
+      </div>
+
+    </section>
+
+  </main>
 
   <!-- 頁尾 -->
   <footer>
-    <p>NUANNUAN WALKING GUIDE</p>
+    <p>KEELUNG WHERE TO GO</p>
+    <p>基隆哪裡趣・暖暖篇</p>
     <p>探索暖暖・感受自然・發現地方之美</p>
   </footer>
 
 </body>
 </html>
+
