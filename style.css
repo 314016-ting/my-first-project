@@ -1,0 +1,445 @@
+
+/* ===== 全站基本設定 ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  background-color: #FFFEFA;
+  color: #245B78;
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== 上方藍色橫幅 ===== */
+.top-banner {
+  width: 100%;
+  height: 70px;
+  background-color: #08658F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 10;
+}
+
+.top-banner p {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+/* ===== 右上角選單 ===== */
+.menu {
+  position: absolute;
+  top: 95px;
+  right: 5%;
+  z-index: 20;
+}
+
+.menu summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #08658F;
+  font-weight: bold;
+}
+
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.menu-icon {
+  font-size: 28px;
+}
+
+.menu-content {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  width: 170px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-content a {
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: #286F88;
+  transition: 0.3s;
+}
+
+.menu-content a:hover {
+  background-color: #E5F2F0;
+}
+
+/* ===== 左側垂直導覽列 ===== */
+.side-nav {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 165px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 25px 20px;
+  z-index: 15;
+}
+
+.side-nav a {
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding: 9px 12px;
+  border-radius: 25px;
+  color: #286F88;
+  transition: 0.3s;
+}
+
+.side-nav a:hover,
+.side-nav a.active {
+  background-color: #DCEEE9;
+  color: #08658F;
+}
+
+/* ===== 首頁主視覺 ===== */
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 70px 10% 70px 190px;
+
+  background-image: url("background.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+/* 右側標題 */
+.hero-content {
+  width: 48%;
+  max-width: 520px;
+  text-align: center;
+  padding: 35px;
+  background-color: rgba(255, 255, 255, 0.82);
+  border-radius: 35px;
+}
+
+.small-title {
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: #299FB5;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  line-height: 1.5;
+  letter-spacing: 5px;
+  color: #08658F;
+  font-weight: 900;
+}
+
+.hero h1 span {
+  display: block;
+  color: #329D61;
+  font-size: 42px;
+}
+
+.hero-text {
+  font-size: 15px;
+  color: #537A80;
+  margin: 20px 0 30px;
+}
+
+.main-button {
+  display: inline-block;
+  background-color: #24AFC2;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.main-button:hover {
+  background-color: #08709A;
+  transform: translateY(-3px);
+}
+
+/* ===== 共用區塊 ===== */
+.section {
+  padding: 100px 10%;
+  scroll-margin-top: 30px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.english-title {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #24AFC2;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  letter-spacing: 3px;
+  color: #08658F;
+  margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+  color: #718B88;
+  font-size: 14px;
+}
+
+/* ===== 認識暖暖 ===== */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-content img {
+  width: 52%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h3 {
+  font-size: 28px;
+  line-height: 1.6;
+  color: #08709A;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #718B88;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* ===== 特色景點 ===== */
+.scenery {
+  background-color: #EFF6F0;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.scenery-card {
+  background-color: #FFFEFA;
+  overflow: hidden;
+  border-radius: 24px;
+  box-shadow: 0 5px 18px rgba(67, 120, 105, 0.10);
+  transition: 0.3s;
+}
+
+.scenery-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(67, 120, 105, 0.16);
+}
+
+.scenery-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-text {
+  padding: 25px;
+}
+
+.card-text span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #299FB5;
+}
+
+.card-text h3 {
+  font-size: 21px;
+  color: #08658F;
+  margin: 8px 0;
+}
+
+.card-text p {
+  font-size: 13px;
+  color: #718B88;
+}
+
+/* ===== 在地文化 ===== */
+.culture {
+  background:
+    linear-gradient(
+      rgba(8, 78, 103, 0.72),
+      rgba(8, 78, 103, 0.72)
+    ),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b")
+    center/cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+.culture-content {
+  max-width: 600px;
+  margin: auto;
+}
+
+.culture h2 {
+  font-size: 38px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.culture-content > p:not(.english-title) {
+  color: #E4F1EF;
+  margin-bottom: 30px;
+}
+
+.text-link {
+  display: inline-block;
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+/* ===== 交通資訊 ===== */
+.transport {
+  background-color: #F5F8F0;
+}
+
+.transport-content {
+  text-align: center;
+  padding: 35px;
+  background-color: white;
+  border-radius: 25px;
+  color: #64847B;
+}
+
+/* ===== 頁尾 ===== */
+footer {
+  text-align: center;
+  padding: 35px;
+  background-color: #08658F;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+footer p + p {
+  margin-top: 8px;
+  color: #D4EAF0;
+}
+
+/* ===== 手機版排版 ===== */
+@media (max-width: 768px) {
+
+  .top-banner {
+    height: 58px;
+  }
+
+  .top-banner p {
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+
+  .menu {
+    top: 75px;
+    right: 5%;
+  }
+
+  .side-nav {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 100%;
+    padding: 12px;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3px;
+    background-color: #FFFEFA;
+  }
+
+  .side-nav a {
+    font-size: 12px;
+    padding: 6px 9px;
+    letter-spacing: 0;
+  }
+
+  .hero {
+    min-height: 540px;
+    padding: 70px 6%;
+    background-position: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 25px 15px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero h1 span {
+    font-size: 30px;
+  }
+
+  .section {
+    padding: 65px 7%;
+  }
+
+  .about-content {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .about-content img {
+    width: 100%;
+    height: 250px;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+
+  .culture h2 {
+    font-size: 30px;
+  }
+}
